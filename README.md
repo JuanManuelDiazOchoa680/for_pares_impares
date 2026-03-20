@@ -32,3 +32,51 @@ for i in range(1, 21):
 ## Construcción
 
 aparece en el archivo for_pares_impares.py la construcción del programa
+
+
+# mutiplos_7_y_9
+programa en Python que averigua e imprima cuantos multiplos de 7 y cuantos multiplos de 9 hay en os numeros comprendidos entre 1000 y 5000
+
+## Análisis
+
+### Variables de entrada
+- n=1000
+- cant_m_7=0
+- cant_m_9=0
+
+### Procesamiento
+for i in range(1, 4001):
+
+    m1=n%7
+    m2=n%9
+    if(m1==0):
+
+        n=n+1
+        cant_m_7=cant_m_7+1
+        print(f"el número {n} es multiplo de 7")
+    elif(m2==0):
+
+        n=n+1
+        cant_m_9=cant_m_9+1
+        print(f"el número {n} es multiplo de 9")
+    else:
+
+        n=n+1
+
+
+## Diseño
+
+![diagrama de flujo](diagrama2.png)
+
+![alt text](image.png)
+
+![alt text](image-1.png)
+
+## Construcción
+
+aparece en el archivo multiplos_7_y_9.py la construcción del programa
+
+
+
+
+
